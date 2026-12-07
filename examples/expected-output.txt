@@ -1,0 +1,184 @@
+### examples/tuesday-five-a-side.csv --teams 2 --seed e2e
+tuesday-five-a-side: 12 players, seed "e2e"
+
+Team 1  total 35  keepers 1
+  Casey Moreno          9  ATT
+  Avery Stone           8  GK
+  Kit Brennan         7.5  ANY
+  Indy Kowalski         4  ATT
+  Jules Haddad        3.5  DEF
+  Lane Osei             3  ANY
+
+Team 2  total 34.5  keepers 1
+  Dana Petrov           7  ATT
+  Ellis Nakamura      6.5  DEF
+  Frankie Adeyemi       6  DEF
+  Gray Lindqvist      5.5  ANY
+  Harper Silva          5  ANY
+  Blake Okafor        4.5  GK
+
+Gap between strongest and weakest team: 0.5
+
+### examples/tuesday-five-a-side.csv --teams 3 --seed e2e
+tuesday-five-a-side: 12 players, seed "e2e"
+
+Team 1  total 23.5  keepers 1
+  Avery Stone           8  GK
+  Ellis Nakamura      6.5  DEF
+  Harper Silva          5  ANY
+  Indy Kowalski         4  ATT
+
+Team 2  total 23  keepers 1
+  Dana Petrov           7  ATT
+  Frankie Adeyemi       6  DEF
+  Gray Lindqvist      5.5  ANY
+  Blake Okafor        4.5  GK
+
+Team 3  total 23  keepers 0
+  Casey Moreno          9  ATT
+  Kit Brennan         7.5  ANY
+  Jules Haddad        3.5  DEF
+  Lane Osei             3  ANY
+
+Gap between strongest and weakest team: 0.5
+
+### examples/league-night.json --teams 2 --seed e2e
+League night (4 teams): 20 players, seed "e2e"
+
+Team 1  total 55.5  keepers 2
+  Quinn Achebe        9.5  ATT
+  Tatum Rossi         7.5  ANY
+  Mika Ferreira         7  GK
+  Vic Andersen        6.5  DEF
+  Noor Valdez           6  GK
+  Zion Mbeki            5  ANY
+  Ari Johansson       4.5  DEF
+  Bex Romano            4  ANY
+  Cam Whitfield       3.5  ATT
+  Fin Oduya             2  ANY
+
+Team 2  total 55.5  keepers 2
+  Remy Laurent        8.5  ATT
+  Sage Murphy           8  DEF
+  Uma Castell           7  ATT
+  Wren Takahashi        6  ANY
+  Xan Delacroix         6  DEF
+  Yael Novak          5.5  ATT
+  Oakley Brandt         5  GK
+  Parker Ito            4  GK
+  Dev Kaur              3  ANY
+  Eden Park           2.5  DEF
+
+Gap between strongest and weakest team: 0
+
+### examples/league-night.json --teams 3 --seed e2e
+League night (4 teams): 20 players, seed "e2e"
+
+Team 1  total 37  keepers 1
+  Remy Laurent        8.5  ATT
+  Mika Ferreira         7  GK
+  Wren Takahashi        6  ANY
+  Yael Novak          5.5  ATT
+  Ari Johansson       4.5  DEF
+  Dev Kaur              3  ANY
+  Eden Park           2.5  DEF
+
+Team 2  total 37  keepers 1
+  Quinn Achebe        9.5  ATT
+  Sage Murphy           8  DEF
+  Oakley Brandt         5  GK
+  Zion Mbeki            5  ANY
+  Bex Romano            4  ANY
+  Cam Whitfield       3.5  ATT
+  Fin Oduya             2  ANY
+
+Team 3  total 37  keepers 2
+  Tatum Rossi         7.5  ANY
+  Uma Castell           7  ATT
+  Vic Andersen        6.5  DEF
+  Noor Valdez           6  GK
+  Xan Delacroix         6  DEF
+  Parker Ito            4  GK
+
+Gap between strongest and weakest team: 0
+
+### examples/names-only.txt --teams 2 --seed e2e
+names-only: 10 players, seed "e2e"
+
+Team 1  total 25  keepers 0
+  Alex                  5  ANY
+  Robin                 5  ANY
+  Sasha                 5  ANY
+  Uri                   5  ANY
+  Xia                   5  ANY
+
+Team 2  total 25  keepers 0
+  Toby                  5  ANY
+  Val                   5  ANY
+  Wes                   5  ANY
+  Yuri                  5  ANY
+  Zara                  5  ANY
+
+Gap between strongest and weakest team: 0
+
+### examples/names-only.txt --teams 3 --seed e2e
+names-only: 10 players, seed "e2e"
+
+Team 1  total 20  keepers 0
+  Alex                  5  ANY
+  Robin                 5  ANY
+  Sasha                 5  ANY
+  Yuri                  5  ANY
+
+Team 2  total 15  keepers 0
+  Toby                  5  ANY
+  Wes                   5  ANY
+  Zara                  5  ANY
+
+Team 3  total 15  keepers 0
+  Uri                   5  ANY
+  Val                   5  ANY
+  Xia                   5  ANY
+
+Gap between strongest and weakest team: 5
+
+### examples/old-app-tiers.txt --teams 2 --seed e2e
+old-app-tiers: 10 players, seed "e2e"
+
+Team 1  total 28  keepers 0
+  Gale Ortega           8  ANY
+  Jem Castillo          5  ANY
+  Kai Lundgren          5  ANY
+  Nico Paredes          5  ANY
+  Pip Sorensen          5  ANY
+
+Team 2  total 28  keepers 0
+  Ozzie Hart            8  ANY
+  Hollis Mwangi         7  ANY
+  Iris Bjork            7  ANY
+  Lux Achterberg        3  ANY
+  Marlo Fitz            3  ANY
+
+Gap between strongest and weakest team: 0
+
+### examples/old-app-tiers.txt --teams 3 --seed e2e
+old-app-tiers: 10 players, seed "e2e"
+
+Team 1  total 18  keepers 0
+  Gale Ortega           8  ANY
+  Jem Castillo          5  ANY
+  Kai Lundgren          5  ANY
+
+Team 2  total 19  keepers 0
+  Hollis Mwangi         7  ANY
+  Iris Bjork            7  ANY
+  Pip Sorensen          5  ANY
+
+Team 3  total 19  keepers 0
+  Ozzie Hart            8  ANY
+  Nico Paredes          5  ANY
+  Lux Achterberg        3  ANY
+  Marlo Fitz            3  ANY
+
+Gap between strongest and weakest team: 1
+

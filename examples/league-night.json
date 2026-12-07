@@ -1,0 +1,35 @@
+{
+  "format": "futsal-squad",
+  "version": 1,
+  "name": "League night (4 teams)",
+  "players": [
+    { "name": "Mika Ferreira", "rating": 7, "position": "GK" },
+    { "name": "Noor Valdez", "rating": 6, "position": "GK" },
+    { "name": "Oakley Brandt", "rating": 5, "position": "GK" },
+    { "name": "Parker Ito", "rating": 4, "position": "GK" },
+    { "name": "Quinn Achebe", "rating": 9.5, "position": "ATT" },
+    { "name": "Remy Laurent", "rating": 8.5, "position": "ATT" },
+    { "name": "Sage Murphy", "rating": 8, "position": "DEF" },
+    { "name": "Tatum Rossi", "rating": 7.5, "position": "ANY" },
+    { "name": "Uma Castell", "rating": 7, "position": "ATT" },
+    { "name": "Vic Andersen", "rating": 6.5, "position": "DEF" },
+    { "name": "Wren Takahashi", "rating": 6, "position": "ANY" },
+    { "name": "Xan Delacroix", "rating": 6, "position": "DEF" },
+    { "name": "Yael Novak", "rating": 5.5, "position": "ATT" },
+    { "name": "Zion Mbeki", "rating": 5, "position": "ANY" },
+    { "name": "Ari Johansson", "rating": 4.5, "position": "DEF" },
+    { "name": "Bex Romano", "rating": 4, "position": "ANY" },
+    { "name": "Cam Whitfield", "rating": 3.5, "position": "ATT" },
+    { "name": "Dev Kaur", "rating": 3, "position": "ANY" },
+    { "name": "Eden Park", "rating": 2.5, "position": "DEF" },
+    { "name": "Fin Oduya", "rating": 2, "position": "ANY" }
+  ],
+  "together": [
+    ["Dev Kaur", "Eden Park"],
+    ["Bex Romano", "Cam Whitfield"]
+  ],
+  "apart": [
+    ["Quinn Achebe", "Remy Laurent"],
+    ["Sage Murphy", "Tatum Rossi"]
+  ]
+}

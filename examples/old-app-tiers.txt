@@ -1,0 +1,12 @@
+# The previous version of this app used skill tiers. They still import:
+# experienced = 8, senior = 7, intermediate = 5, beginner = 3, no tier = 5.
+Gale Ortega, experienced
+Hollis Mwangi, senior
+Iris Bjork, senior
+Jem Castillo, intermediate
+Kai Lundgren, intermediate
+Lux Achterberg, beginner
+Marlo Fitz, beginner
+Nico Paredes
+Ozzie Hart, experienced
+Pip Sorensen, intermediate

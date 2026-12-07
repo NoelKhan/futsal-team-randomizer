@@ -1,0 +1,15 @@
+{
+  "name": "futsal-team-randomizer",
+  "version": "1.0.0",
+  "description": "Balanced, seeded futsal team splits in a zero-build static web app",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "demo": "node bin/split.js examples/tuesday-five-a-side.csv --teams 2 --seed demo"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
