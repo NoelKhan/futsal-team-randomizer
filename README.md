@@ -11,6 +11,9 @@ It is one static page with no build step, no server and no tracking. Open
 `index.html` in any browser (from disk is fine) or host the folder anywhere
 static, such as GitHub Pages.
 
+**Try it:** <https://noelkhan.github.io/futsal-team-randomizer/> (served from
+this repo by GitHub Pages; your squads stay in your own browser).
+
 ## Quick start
 
 ```bash

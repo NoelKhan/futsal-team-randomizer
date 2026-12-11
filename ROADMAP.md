@@ -11,6 +11,7 @@ ready-made brief in [docs/prompts/](docs/prompts/).
 - Match timer and rolling-subs plan
 - Property tests for fairness, golden-file e2e of the CLI, page-integrity test
 - Mobile-first, accessible, light and dark
+- Live on GitHub Pages: <https://noelkhan.github.io/futsal-team-randomizer/>
 
 ## Next
 
@@ -31,7 +32,6 @@ ready-made brief in [docs/prompts/](docs/prompts/).
 
 ## Later
 
-- Publish on GitHub Pages from the public repo, with the URL in the README
 - Translations (the page text is small; start with Portuguese and Spanish)
 - Print view of the teams for a noticeboard
 - QR code for the share link, drawn locally with no library
